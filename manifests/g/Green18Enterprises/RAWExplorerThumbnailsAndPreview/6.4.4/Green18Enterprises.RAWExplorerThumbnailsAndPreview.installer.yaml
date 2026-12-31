@@ -1,0 +1,53 @@
+# Created with New-WingetManifests.ps1
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+
+PackageIdentifier: Green18Enterprises.RAWExplorerThumbnailsAndPreview
+PackageVersion: 6.4.4
+Platform:
+- Windows.Desktop
+MinimumOSVersion: 10.0.0.0
+InstallerType: wix
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+FileExtensions:
+- 3fr
+- arw
+- cr2
+- cr3
+- crw
+- dcr
+- dng
+- erf
+- fff
+- iiq
+- k25
+- kdc
+- mef
+- mos
+- nef
+- nrw
+- orf
+- pef
+- raf
+- rw2
+- rwl
+- sr2
+- srf
+- srw
+ProductCode: '{B4F0C7AE-A8B7-421A-B19D-115BA5EF6E73}'
+ReleaseDate: 2026-12-30
+AppsAndFeaturesEntries:
+- DisplayName: Camera RAW - Explorer Thumbnails and Preview
+  Publisher: Green 18 Enterprises LLC
+  ProductCode: '{B4F0C7AE-A8B7-421A-B19D-115BA5EF6E73}'
+  UpgradeCode: '{F52CB872-371A-4E03-8554-30B7FB66F834}'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://explorerpreview.com/download/Camera-RAW-Explorer-Thumbnails-and-Preview-6.4.4.msi
+  InstallerSha256: 4CDB156D942DCED1BEB5502612F6590EF5FF9AC71374D07C8E5E337A6FF33944
+ManifestType: installer
+ManifestVersion: 1.12.0

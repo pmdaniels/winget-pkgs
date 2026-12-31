@@ -1,0 +1,43 @@
+# Created with New-WingetManifests.ps1
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+
+PackageIdentifier: Green18Enterprises.RAWExplorerThumbnailsAndPreview
+PackageVersion: 6.4.4
+PackageLocale: en-US
+Publisher: Green 18 Enterprises
+PublisherUrl: https://explorerpreview.com
+PrivacyUrl: https://explorerpreview.com/privacy
+Author: Green 18 Enterprises
+PackageName: RAW - Explorer Thumbnails and Preview
+PackageUrl: https://explorerpreview.com/raw
+License: Proprietary
+LicenseUrl: https://explorerpreview.com/terms
+Copyright: Copyright (c) 2026 Green 18 Enterprises LLC. All rights reserved.
+ShortDescription: Thumbnails and a Preview pane for CR2, CR3, NEF, ARW, DNG and other camera RAW photos in Windows Explorer.
+Description: |-
+  See RAW photos in Windows Explorer: real thumbnails for camera RAW files such as Canon .cr2 and .cr3, Nikon .nef, Sony .arw, Fujifilm .raf and DNG, plus a working Preview pane. Nothing leaves your PC.
+  File Explorer shows each raw shot as a thumbnail, and the Preview pane shows the picture, so a folder of shots is easy to browse. Also supports Olympus, Panasonic, Pentax, Leica, Hasselblad, Phase One and other camera RAW formats.
+  Your photo app still opens your files; this only adds thumbnails and previews.
+  Includes a short free trial; a license key keeps it working after that. Works offline with no account.
+Moniker: raw-thumbnails
+Tags:
+- arw
+- camera-raw
+- cr2
+- cr3
+- dng
+- file-explorer
+- nef
+- photos
+- preview-handler
+- preview-pane
+- raw
+- shell-extension
+- thumbnail-handler
+- thumbnails
+Agreements:
+- AgreementLabel: Terms of Use
+  AgreementUrl: https://explorerpreview.com/terms
+PurchaseUrl: https://buy.stripe.com/cNieV61QI82H0lZdAk7N60P
+ManifestType: defaultLocale
+ManifestVersion: 1.12.0
